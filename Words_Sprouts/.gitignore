@@ -1,0 +1,23 @@
+# Terraform
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfstate.*.backup
+terraform/response.json
+
+# Lambda
+lambda/lambda.zip
+lambda/handler_working_Copy.py
+
+# Frontend
+frontend/frontend/node_modules/
+frontend/frontend/build/
+frontend/src/
+frontend/package-lock.json
+
+# Salesforce (unrelated)
+.sfdx/
+
+# General
+.DS_Store
+*.env
